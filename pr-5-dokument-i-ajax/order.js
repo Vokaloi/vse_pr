@@ -1,0 +1,1 @@
+console.log("Выполняется order.js");
